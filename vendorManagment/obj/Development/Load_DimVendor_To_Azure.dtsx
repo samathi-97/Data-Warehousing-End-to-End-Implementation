@@ -1,0 +1,152 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="12/21/2025 12:46:15 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-I3B3S4U"
+  DTS:CreatorName="DESKTOP-I3B3S4U\User"
+  DTS:DTSID="{31826052-346C-435D-894B-E53E3A814793}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1010.2"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="Load_DimVendor_To_Azure"
+  DTS:PackageType="5"
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{FF23A355-70C1-48CA-A85A-64D0629D5059}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-I3B3S4U.ABC_Vendor_DW]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{A3604EAE-9D26-4938-95D1-31D4F8B77175}"
+      DTS:ObjectName="DESKTOP-I3B3S4U.ABC_Vendor_DW">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-I3B3S4U;Initial Catalog=ABC_Vendor_DW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Load_DimVendor_To_Azure-{A3604EAE-9D26-4938-95D1-31D4F8B77175}DESKTOP-I3B3S4U.ABC_Vendor_DW;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-I3B3S4U.ABC_Vendor_DW 1]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{C39D3D76-8F3D-4232-87B8-DAA6526E7BC1}"
+      DTS:ObjectName="DESKTOP-I3B3S4U.ABC_Vendor_DW 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-I3B3S4U;Initial Catalog=ABC_Vendor_DW;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Trust Server Certificate=True;Application Name=SSIS-Load_DimVendor_To_Azure-{C39D3D76-8F3D-4232-87B8-DAA6526E7BC1}DESKTOP-I3B3S4U.ABC_Vendor_DW 1;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-I3B3S4U.ABC_Vendor_OLTP]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{5BCA1C7C-C2DA-4637-85C3-EA9B27CA7457}"
+      DTS:ObjectName="DESKTOP-I3B3S4U.ABC_Vendor_OLTP">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-I3B3S4U;Initial Catalog=ABC_Vendor_OLTP;Provider=MSOLEDBSQL19.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Load_DimVendor_To_Azure-{5BCA1C7C-C2DA-4637-85C3-EA9B27CA7457}DESKTOP-I3B3S4U.ABC_Vendor_OLTP;Trust Server Certificate=True;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[sapudw.database.windows.net.DW_Azure_SSIS.sapu]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{5F331007-9DFE-40F6-8CD4-BF5EE1ACAE53}"
+      DTS:ObjectName="sapudw.database.windows.net.DW_Azure_SSIS.sapu">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=sapudw.database.windows.net;User ID=sapu;Initial Catalog=DW_Azure_SSIS;Provider=MSOLEDBSQL19.1;Auto Translate=False;Application Name=SSIS-Load_DimVendor_To_Azure-{5F331007-9DFE-40F6-8CD4-BF5EE1ACAE53}sapudw.database.windows.net.DW_Azure_SSIS.sapu;Trust Server Certificate=True;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAggoZjPyCkkSV1k6VcAJIRgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABHriDECNaPKMQJ3HxuNfZOgbIGlSgOHnM1qTlNtphM7AAAAAAOgAAAAAIAACAAAACtqy1I4moZpZYYh83GLxwSw08+KbecKxXtvYBUpgoKBSAAAAA4J5nEtXL1hPeAWJ24Etk0iVIkESYBGG4rNz0klwWVREAAAAB6sw198CphwsDPgAHQptUF1aIHG+axkVAcQqB+GXibRlUEiV9jCo7s6/KcOUjWL3kclnbdOfSxnlzL3YnWyh+t</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[sapudw.database.windows.net.DW_Azure_SSIS.sapu1]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{7812CA3B-69FB-46FE-815C-3F91066BDA9A}"
+      DTS:ObjectName="sapudw.database.windows.net.DW_Azure_SSIS.sapu1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=sapudw.database.windows.net;User ID=sapu;Initial Catalog=DW_Azure_SSIS;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAggoZjPyCkkSV1k6VcAJIRgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABT+ElDlsH+iU5D8BVd0kSmG7/p/NiH/OdRVKMv+DA7JwAAAAAOgAAAAAIAACAAAAAz9+9di6C6qUcf3ZGGSG7daEa+RFWhvBm0HgoTnUvj8iAAAABZaYhJ+Q/uBMeV+iocPgTKVZeTLI6HRifpmsFyhx3xmUAAAABznoiUYQb1ZZtE9GXzvJwrG2e/9SH9q/joTVbkUKCtBCmD/A88i1T6CLaHQ/cLYr5i+P+cMbgkCN/DzLsB1z4O</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[sapudw.database.windows.net.DW_Azure_SSIS.sapu1 1]"
+      DTS:CreationName="ADO.NET:Microsoft.Data.SqlClient.SqlConnection, Microsoft.Data.SqlClient, Version=5.0.0.0, Culture=neutral, PublicKeyToken=23ec7fc2d6eaa4a5"
+      DTS:DTSID="{95C17C26-A19D-4819-ADC4-4F1EADFB4030}"
+      DTS:ObjectName="sapudw.database.windows.net.DW_Azure_SSIS.sapu1 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectionString="Data Source=sapudw.database.windows.net;User ID=sapu;Initial Catalog=DW_Azure_SSIS;">
+          <DTS:Password
+            DTS:Name="Password"
+            Sensitive="1"
+            Encrypted="1">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAggoZjPyCkkSV1k6VcAJIRgAAAAAIAAAARABUAFMAAAAQZgAAAAEAACAAAABdbrOhuFyfFtg8fjhBfO822izAFxzYvMkQ4pY7zyXdPAAAAAAOgAAAAAIAACAAAACEc9HoXceTkVRAGm4dvbkvvJLwxDZGA7JlTR4mBF8+byAAAACTBf9Eiuz9KYbWXJoSNs2A+mCxXupUhzcg9LS90MIpYEAAAAA6761grwv9sZcbb0/LGv0TJ1YIwsa3JOQBzE0AexQeUPBVZzDOO5iYofhfva6miZFVWSMokWPQbJlC9ZYFqEte</DTS:Password>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[{0F961581-0834-4011-866E-572115C26375\}]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{0F961581-0834-4011-866E-572115C26375}"
+      DTS:ObjectName="{0F961581-0834-4011-866E-572115C26375}">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Data Flow Task"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{1EF4930E-F0BF-427D-9390-3B8B5876B8D7}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Data Flow Task"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\Data Flow Task"
+          TopLeft="58.3333301461407,51.1333329777585" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
